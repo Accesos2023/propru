@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Librería ProPru</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <h1 class="logo">Librería <span>ProPru</span></h1>
+      <nav class="main-nav">
+        <input id="search" type="search" placeholder="Buscar libros, autor, ISBN...">
+      </nav>
+      <button id="cart-btn" class="cart-btn">Carrito (<span id="cart-count">0</span>)</button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container">
+        <h2>Encuentra tu próxima lectura</h2>
+        <p>Novelas, pensamiento, ciencia, infantil y más. Envíos rápidos y precios justos.</p>
+        <a href="#catalog" class="btn">Ver catálogo</a>
+      </div>
+    </section>
+
+    <section id="catalog" class="container catalog">
+      <h3>Catálogo</h3>
+      <div id="books" class="books-grid">
+        <!-- Los libros se inyectan con JavaScript -->
+      </div>
+    </section>
+  </main>
+
+  <!-- Modal / Sidebar de carrito -->
+  <div id="cart-modal" class="cart-modal" aria-hidden="true">
+    <div class="cart-panel">
+      <button id="close-cart" class="close-btn">×</button>
+      <h3>Tu carrito</h3>
+      <div id="cart-items" class="cart-items"></div>
+      <div class="cart-footer">
+        <div class="total">Total: <strong id="cart-total">€0.00</strong></div>
+        <button id="checkout" class="btn primary">Pagar</button>
+      </div>
+    </div>
+  </div>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>© <span id="year"></span> Librería ProPru — Venta de libros</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
